@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# Open in colab: https://colab.research.google.com/github/brochhagen/nlpupf/blob/main/material/2027q2/session01/session0102.ipynb
+# Open in colab: https://colab.research.google.com/github/CorentinKervadec/nlpupf/blob/main/material/2027q2/session01/session0102.ipynb
 # 
 # 
 # # Handling text (Session 01.02)
