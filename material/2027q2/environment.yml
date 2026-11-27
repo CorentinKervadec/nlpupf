@@ -13,6 +13,8 @@ dependencies:
   - scikit-learn
   - nltk
   - gensim
+  - requests
+  - beautifulsoup4
   - tqdm
   - jupyter
   - notebook

@@ -2,10 +2,13 @@
 
 W1  Intro + Handling text (Ex 1 handed out)
     reuse: 2026q2/session01 (notebook0101, session0102 spaCy, trump.py, spacy-pipeline.svg)
-           2026q2/session02/handling-text-exercises.ipynb; ex1 moved here
-W2  Tokenization
-    reuse: 2026q2/session02 (session0202-spaCyIntro, notebook0201-regex, s02a01.py)
+           ex1 moved here
+W2  Tokenization + normalization
+    reuse: 2026q2/session02 (session0202-spaCyIntro, notebook0201-regex, s02a01.py,
+           handling-text-exercises.ipynb)
     new:   dedicated tokenization lecture (BPE etc.)
+           tokenization-playground.md: in-class interactive activity using
+           https://tokenization-tutorial.github.io/playground/ (EMNLP tutorial)
 W3  Language models (architecture): ngrams, RNN, attention + embeddings
     reuse: 2026q2/session04 (notebook0401-transformers, notebook0402-embeddings)
     note:  sequence labeling (POS/NER, HMM) from 2026q2/session03 is DROPPED
