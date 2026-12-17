@@ -5,6 +5,12 @@ output:
 urlcolor: blue
 ---
 # NLP session 04: Preparation for next session
+
+Every session opens with a **reading discussion** (about 20 minutes). As part of your preparation:
+
+ * **Prepare one question** about the reading below: something you did not understand, did not agree with, or want to know more about. **Post it on this week's forum thread on Aula Global by 20:00 the evening before the session.**
+ * In class, a few of the posted questions are picked at random: their authors ask them, and, after a short think break, a randomly picked classmate answers, with the asker commenting on the answer.
+
  * If you don't know or don't remember how to [multiply matrices](https://www.khanacademy.org/math/precalculus/x9e81a4f98389efdf:matrices/x9e81a4f98389efdf:multiplying-matrices-by-matrices/a/multiplying-matrices) or [vectors with matrices](https://mbernste.github.io/posts/matrix_vector_mult/) make sure to look it up.
  * Watch the first lecture of [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html).
  

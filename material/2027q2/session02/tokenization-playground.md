@@ -42,7 +42,7 @@ Back in **Choose an example**, switch to the same river-trip draft in other lang
 
 2. Why does the **Space-delimited** baseline fail completely for Chinese, Japanese, and Thai? How does BPE cope instead?
 
-3. Token count is a rough proxy for the computational cost of processing a sentence in a language model. What does your ranking imply for speakers of which languages, or for a genre like song lyrics or tweets (remember Exercise 1)?
+3. Token count is a rough proxy for the computational cost of processing a sentence in a language model. What does your ranking imply for speakers of which languages, or for a genre like song lyrics or tweets?
 
 ***
 
@@ -54,7 +54,7 @@ Choose the passage **"A familiar spelling"** first and note the token count of o
 
 2. In session 01 you normalized text with lowercasing and lemmatization before counting. Look at the passages **"Precomposed accents"** and **"Decomposed accents"** in the playground. Explain, in your own words, why "canonicalization" of Unicode is a form of normalization too, and why a naive tokenizer can treat two *visually identical* strings as different.
 
-3. Based on what you saw today, do you expect Zipf's law to hold for *tokens* the same way it holds for *words* (as you measured in Exercise 1)? Why / why not?
+3. Based on what you saw today, do you expect Zipf's law to hold for *tokens* the same way it holds for *words* (as in week 1's excursion)? Why / why not? Exercise 1, handed out today, asks you to check exactly this.
 
 ***
 

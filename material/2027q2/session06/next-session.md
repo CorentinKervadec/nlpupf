@@ -5,6 +5,11 @@ urlcolor: blue
 ---
 # NLP session 07: Preparation for next session
 
+Every session opens with a **reading discussion** (about 20 minutes). As part of your preparation:
+
+ * **Prepare one question** about the reading below: something you did not understand, did not agree with, or want to know more about. **Post it on this week's forum thread on Aula Global by 20:00 the evening before the session.**
+ * In class, a few of the posted questions are picked at random: their authors ask them, and, after a short think break, a randomly picked classmate answers, with the asker commenting on the answer.
+
  * Read [Jurafsky & Martin](https://web.stanford.edu/~jurafsky/slp3/9.pdf)'s Chapter 9.
 
 ### Recommended:

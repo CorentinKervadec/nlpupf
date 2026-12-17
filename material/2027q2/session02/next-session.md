@@ -6,6 +6,11 @@ urlcolor: blue
 ---
 # NLP session 02: Preparation for next session
 
+Every session opens with a **reading discussion** (about 20 minutes). As part of your preparation:
+
+ * **Prepare one question** about the reading below: something you did not understand, did not agree with, or want to know more about. **Post it on this week's forum thread on Aula Global by 20:00 the evening before the session.**
+ * In class, a few of the posted questions are picked at random: their authors ask them, and, after a short think break, a randomly picked classmate answers, with the asker commenting on the answer.
+
   * Read [Jurafsky & Martin](https://web.stanford.edu/~jurafsky/slp3/)'s Chapter 17: "[Sequence Labeling for Parts of Speech and Named Entities](https://web.stanford.edu/~jurafsky/slp3/17.pdf)". While it is useful to read the section, we will not discuss Conditional Random Fields (Section 17.5) in this class. So feel free to skim or skip this part if you're short on time.
 
   * Work through sections 5-9 from Chapter 1 of the free interactive course "Advanced NLP with spaCy": [https://course.spacy.io/en/](https://course.spacy.io/en/)

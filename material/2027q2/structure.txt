@@ -1,27 +1,58 @@
 2027q2 - NLP course plan (adapted from 2026q2, original material by T. Brochhagen)
 
-W1  Intro + Handling text (Ex 1 handed out)
+W1  Intro + Handling text
     reuse: 2026q2/session01 (notebook0101, session0102 spaCy, trump.py, spacy-pipeline.svg)
-           ex1 moved here
 W2  Tokenization + normalization
     reuse: 2026q2/session02 (session0202-spaCyIntro, notebook0201-regex, s02a01.py,
            handling-text-exercises.ipynb)
-    new:   dedicated tokenization lecture (BPE etc.)
+    new:   dedicated tokenization lecture (BPE etc., incl. HF tokenizer exploration:
+           AutoTokenizer + vocab-file activity; explicit word-boundary pre-tokenization)
            tokenization-playground.md: in-class interactive activity using
            https://tokenization-tutorial.github.io/playground/ (EMNLP tutorial)
-W3  Language models (architecture): ngrams, RNN, attention + embeddings
-    reuse: 2026q2/session04 (notebook0401-transformers, notebook0402-embeddings)
-    note:  sequence labeling (POS/NER, HMM) from 2026q2/session03 is DROPPED
-    new:   ngram LMs, RNN and attention lectures
+W3  Language models by counting: n-grams, perplexity, embeddings bridge
+    new:   session03/notebook0301-ngrams.ipynb (unigram -> bigram -> n-gram,
+           generation, the sparsity wall, smoothing + perplexity, BPE-variant
+           comparison, distributional bridge to embeddings, RNN/attention preview)
+    corpus: A Christmas Carol (Gutenberg ebook 46; TA request Dec 2026, replaced
+           Pride and Prejudice; smaller corpus makes the sparsity wall hit
+           earlier); new section 0 "look at the data first" (raw file vs cleaned
+           book vs mid-book page, three observations) before any counting
+    reuse: session03/notebook0402-embeddings.ipynb (embeddings lab incl.
+           contextualized via spacy[transformers]; intro cell now links back to
+           notebook0301's distributional bridge),
+           "Word embeddings. A brief introduction.pdf"
+    note:  notebook0401-transformers retired from W3; decide when building W6
+           whether to transplant its bias/multilingual discussion
 W4  Neural networks
-    reuse: 2026q2/session05 (neural linear regression.ipynb, nn-overview.pdf)
-    prep:  Karpathy Zero to Hero lectures 1-3 (as assigned in 2026 next-session docs)
+    reuse: 2026q2/session05 (neural linear regression.ipynb: build-the-engine-by-
+           hand intro, now 35' and preceding the gender notebook; nn-overview.pdf
+           as visual support only)
+    new:   session04/notebook0401-gender.ipynb (grammatical gender from
+           orthography, PyTorch: baselines, autograd, train/val/test +
+           student hyperparameter search, SGD and noise, overfitting on an
+           impossible task (word length from frozen embeddings), fine-tuning
+           Catalan -> French, induction-bias table MLP/RNN/attention)
+           session04/prepare-gender-data.py (one-time UD treebank extraction ->
+           data/gender-ca.tsv + gender-fr.tsv; commit the TSVs, students never
+           run the script; notebook falls back to a 48-word sample without them)
+    prep:  Karpathy Zero to Hero lectures 1-3; spaCy ca_core_news_md download
+    moved: statistics refresher from W2 (session0203-stats.ipynb) folded into the
+           math refresher block together with matrix/vector multiplication
+    note:  timetable deliberately overfull (see session04/session-structure.md);
+           regression notebook re-verification still pending (R-magic cells)
 W5  Character-level language model
     reuse: 2026q2/session06 (session06-01-char-level-lms.ipynb, bengioetal.png)
+    new:   opening overview block (TA request Dec 2026): recap of W1-W4 (handling
+           text, tokenization, counting, neural nets), each week framed as one
+           component of the LM built that day, before the integration into
+           language modelling; see session05/session-structure.md
     prep:  Karpathy Zero to Hero "Let's build GPT" (2026 session06 next-session.md)
-W6  Annotation and data (Exam = Ex 2)
+W6  Annotation and data (Exam = Ex 2) -> Nora prepare it
     reuse: 2026q2/session07 (notebook0701-hil, human-in-the-loop slides)
-    new:   exam format
+    new:   exam format (1h30, start with the exam); question formats agreed with
+           TA Dec 2026: multiple-choice questions, one task broken down into
+           steps to solve, a code excerpt to comment; scope weeks 1-5, drawn
+           from the exam-key-concepts boxes
 W7  GPT hands-on, Karpathy Zero to Hero #1 (Ex 3 handed out)
     base:  Karpathy nn-zero-to-hero / nanoGPT ("Let's build GPT" video)
     format: students read and modify existing code (e.g. attention block),
@@ -29,9 +60,12 @@ W7  GPT hands-on, Karpathy Zero to Hero #1 (Ex 3 handed out)
 W8  GPT hands-on, Karpathy Zero to Hero #2
     base:  same as W7, continued (training loop, decoding)
 W9  Recap
-    new
+    + see their exam + ask questions
 
 Exercises (templates reusable from 2026q2):
-    Ex 1: ex1.md now in session01 (Zipf's law of abbreviation, was 2026 s03)
+    Ex 1: ex1.md in session02 (tokenizers across languages: fertility, compression,
+           fragmentation, vocabulary usage over 5 languages and 3+ tokenizers;
+           handed out W2, due W4; replaces 2026 Zipf s03, keeps a Zipf bridge
+           as task 5)
     Ex 2: session05/ex2.md (char-based LMs / polysemy, 2026 s06/s08)
     Ex 3: session07/ex3.md (open project, 2026 s09)

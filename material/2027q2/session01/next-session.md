@@ -6,12 +6,20 @@ urlcolor: blue
 ---
 # NLP session 01: Preparation for next session
 
+Every session from next week on opens with a **reading discussion** (about 20 minutes). As part of your preparation:
+
+ * **Prepare one question** about the reading below: something you did not understand, did not agree with, or want to know more about. **Post it on this week's forum thread on Aula Global by 20:00 the evening before the session.**
+ * In class, a few of the posted questions are picked at random: their authors ask them, and, after a short think break, a randomly picked classmate answers, with the asker commenting on the answer.
+
  * Read [Jurafsky & Martin](https://web.stanford.edu/~jurafsky/slp3/)'s Chapter 2: "[Words and Tokens](https://web.stanford.edu/~jurafsky/slp3/2.pdf)"
  
  * Go to [https://spacy.io/usage/spacy-101](https://spacy.io/usage/spacy-101):
    * Read the entire presentation page. Don't worry if you don't understand everything. You will at the end of the class. 
    
    * Work through the first 4 sections from Chapter 1 of the free interactive course "Advanced NLP with spaCy": [https://course.spacy.io/en/](https://course.spacy.io/en/)
+ 
+ ***
+
 
 ### Optional
 

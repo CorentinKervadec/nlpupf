@@ -5,6 +5,12 @@ output:
 urlcolor: blue
 ---
 # NLP session 06: Preparation for next session
+
+Every session opens with a **reading discussion** (about 20 minutes). As part of your preparation:
+
+ * **Prepare one question** about the reading below: something you did not understand, did not agree with, or want to know more about. **Post it on this week's forum thread on Aula Global by 20:00 the evening before the session.**
+ * In class, a few of the posted questions are picked at random: their authors ask them, and, after a short think break, a randomly picked classmate answers, with the asker commenting on the answer.
+
  * Watch the lecture of [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) *Let's build GPT: from scratch, in code, spelled out*. If you are confident in your understanding of bigram models and backpropagation, you can skip/fast-forward the contents from about minute 22 to minute 42. Watch at least until 1:19. The remainder of the video is interesting but not essential to understand the basics of large language models such as GPT. We will not discuss the content from 1:19 onward in detail in this class.
  * Read Chapter 1, *Introduction to human-in-the-loop machine learning*, from the book "Human-in-the-Loop Machine Learning" (PDF in Aula Global)
  
